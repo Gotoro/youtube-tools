@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "YT Comment Export",
+  "version": "1.0",
+  "browser_specific_settings": {"gecko": {
+    "id": "yt-comments-export@youtube-tools",
+    "data_collection_permissions": {"required": ["none"]}
+  }},
+  "permissions": ["activeTab"],
+  "action": {"default_title": "Export comments", "default_icon": "icon128.png"},
+  "background": {"scripts": ["bg.js"]},
+  "icons": {"128": "icon128.png"},
+  "content_scripts": [{"matches": ["*://*.youtube.com/*"], "js": ["cs.js"]}]
+}
